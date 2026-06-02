@@ -1,0 +1,30 @@
+/mvnw text eol=lf
+*.cmd text eol=crlf
+# Target build directory (Maven)
+target/
+*.egg-info/
+
+# IntelliJ IDEA settings
+.idea/
+*.iml
+*.iws
+
+# Eclipse settings
+.settings/
+.project
+.classpath
+.factorypath
+
+# Log files
+*.log
+
+# Operating System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Help file crashes
+.helphtml
+
+# Application properties override (if you store database passwords locally)
+# application-local.properties
