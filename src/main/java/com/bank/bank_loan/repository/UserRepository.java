@@ -31,5 +31,4 @@ public interface UserRepository extends JpaRepository<User, Integer> {
             String email,
             Pageable pageable
     );
-
 }

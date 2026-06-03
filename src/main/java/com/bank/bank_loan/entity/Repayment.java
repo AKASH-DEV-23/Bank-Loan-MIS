@@ -43,4 +43,8 @@ public class Repayment {
         this.dueDate=dueDate;
         this.amountDue=amountDue;
     }
+
+    public void setApplication(LoanApplication application) {
+        this.loanApplication=application;
+    }
 }

@@ -14,4 +14,6 @@ public interface LoanProductRepository extends JpaRepository<LoanProduct, Intege
     List<LoanProduct> findByProductNameContainingIgnoreCase(String name);
 
     Page<LoanProduct> findByProductNameContainingIgnoreCase(String keyword, Pageable pageable);
+
+    boolean existsByProductName(String productName);
 }
